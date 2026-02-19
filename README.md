@@ -1,16 +1,16 @@
 
 <h1 align="center">Hi there, I'm <a href="https://github.com/sololeveling-01" target="_blank">sololeveling-01</a>
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Data%20Scientist%20 in%20Training&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Building%20Smart%20Solutions%20with%20Code&descAlignY=51&descAlign=62"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Data%20Specialist%20%26%20Automation%20Expert&fontSize=40&animation=fadeIn&fontAlignY=38&desc=Turning%20Data%20into%20Insights%20with%20Accuracy&descAlignY=55&descAlign=62"/>
 </div>
 
-<h3 align="center"> 🚀 Aspiring Data Scientist | IIT Madras BS Degree Student </h3>
+<h3 align="center"> 🚀 Data Entry Specialist | Data Analyst | Python Automation </h3>
 
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=Data+Analysis+with+Python;Machine+Learning+Models;Web+Scraping+%26+Automation;Solving+Complex+Problems)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2E86C1&center=true&vCenter=true&width=500&lines=High+Accuracy+Data+Entry;Automating+Tedious+Tasks+with+Python;Excel+Report+Generation;Data+Cleaning+%26+Formatting)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,59 +18,52 @@
 
 ### 👨‍💻 About Me
 
-Hello! I am a passionate Data Science student currently pursuing my **BS Degree in Data Science and Applications from IIT Madras**. I love turning raw data into meaningful insights and building automated solutions. I am constantly learning new technologies and applying them to solve real-world problems.
+Hello! I am a detailed-oriented **Data Specialist** and **IIT Madras Student** with a strong focus on accuracy and efficiency. I don't just enter data; I automate the process to ensure speed and error-free results.
 
-- 🔭 I’m currently working on **Advanced Machine Learning Projects**
-- 🌱 I’m currently learning **Deep Learning & Cloud Computing**
-- 👯 I’m looking to collaborate on **Open Source Data Science Projects**
-- 💬 Ask me about **Python, SQL, Data Visualization**
-- 📫 How to reach me: **24f2002015@ds.study.iitm.ac.in**
+- ⚡ **Core Skills:** Fast Typing (>60 WPM), 100% Accuracy, Data Verification.
+- 🔧 **Technical Edge:** I use **Python** and **Excel Macros** to handle large datasets instantly.
+- 📂 **Experience:** managing complex spreadsheets, cleaning messy data, and creating clear reports.
+- 📫 **Contact:** **24f2002015@ds.study.iitm.ac.in**
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tools & Technologies
 
 <div align="center">
 
-| **Category** | **Technologies** |
+| **Category** | **Skills** |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-336791?style=flat&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Data Science** | ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat&logo=python&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
+| **Data Processing** | ![Excel](https://img.shields.io/badge/-Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white) ![Google Sheets](https://img.shields.io/badge/-Google_Sheets-34A853?style=flat&logo=google-sheets&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white) |
+| **Automation** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat&logo=selenium&logoColor=white) ![Scripting](https://img.shields.io/badge/-Scripting-000?style=flat&logo=gnu-bash&logoColor=white) |
+| **Reporting** | ![PowerBI](https://img.shields.io/badge/-Power_BI-F2C811?style=flat&logo=power-bi&logoColor=black) ![Matplotlib](https://img.shields.io/badge/-Visualization-11557C?style=flat&logo=python&logoColor=white) ![Word](https://img.shields.io/badge/-Microsoft_Word-2B579A?style=flat&logo=microsoft-word&logoColor=white) |
 
 </div>
 
 ---
 
-### 📂 Featured Projects
+### 📂 Portfolio Projects
 
-| **Project** | **Description** | **Tech Stack** |
+Here are some projects demonstrating my ability to handle data efficiently:
+
+| **Project** | **Description** | **Tools Used** |
 | :--- | :--- | :--- |
-| **[📊 E-commerce Sales Dashboard](https://github.com/sololeveling-01/ecommerce-sales-analysis)** | Analyzed mock sales data to uncover trends, top products, and revenue breakdowns. | Python, Pandas, Matplotlib, Seaborn |
-| **[🔮 Customer Churn Prediction](https://github.com/sololeveling-01/churn-prediction)** | Built a Machine Learning model (Logistic Regression) to predict customer churn with ~80% accuracy. | Python, Scikit-learn, Classification |
-| **[📈 Stock Market Scraper](https://github.com/sololeveling-01/stock-market-scraper)** | Automated tool to fetch and visualize real-time stock data for major tech companies using Yahoo Finance. | Python, yfinance, Automation |
+| **[📊 Sales Report Generator](https://github.com/sololeveling-01/ecommerce-sales-analysis)** | Automatically processes raw sales data to generate monthly formatted reports and charts. Replaces manual Excel work. | Python, Pandas, Excel |
+| **[🔄 Automated Web Data Scraper](https://github.com/sololeveling-01/stock-market-scraper)** | Python script that visits websites, extracts financial data, and saves it neatly into CSV/Excel files. | Python, Web Scraping |
+| **[📉 Customer Data Cleaner](https://github.com/sololeveling-01/churn-prediction)** | A tool that takes messy customer lists, fixes formatting errors, fills missing values, and flags at-risk customers. | Python, Data Cleaning |
 
-> *Check out my repositories for the full code and documentation!*
+> *I combine the precision of manual data entry with the speed of code.*
 
 ---
 
 ### ⚡ GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sololeveling-01&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sololeveling-01&layout=compact&theme=radical&hide_border=true" height="150" alt="languages graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=sololeveling-01&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sololeveling-01&layout=compact&theme=default&hide_border=true" height="150" alt="languages graph"  />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://github.com/sololeveling-01">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sololeveling-01&theme=radical&hide_border=true" alt="streak stats" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <b>Thanks for visiting! Feel free to connect. 🤝</b>
+  <b>Thanks for visiting! Ready to handle your data needs. 🤝</b>
 </div>
